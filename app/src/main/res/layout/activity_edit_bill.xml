@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/app_background">
+
+    <!-- Custom Toolbar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@color/primary_red"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:elevation="4dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="⚡"
+            android:textSize="26sp"
+            android:layout_marginEnd="10dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Edit Bill"
+            android:textColor="@color/white"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+    <!-- Edit Bill Content -->
+    <ScrollView
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@color/app_background"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <!-- Page Header -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="✏️ Edit Bill"
+                android:textColor="@color/primary_red"
+                android:textSize="28sp"
+                android:textStyle="bold"
+                android:gravity="center" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Update your electricity bill information"
+                android:textColor="@color/text_grey"
+                android:textSize="14sp"
+                android:gravity="center"
+                android:layout_marginTop="6dp"
+                android:layout_marginBottom="28dp" />
+
+            <!-- Month -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="📅 Select Month"
+                android:textColor="@color/dark_red"
+                android:textStyle="bold"
+                android:textSize="16sp" />
+
+            <Spinner
+                android:id="@+id/editSpinnerMonth"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="8dp"
+                android:backgroundTint="@color/primary_red" />
+
+            <!-- Electricity Usage -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="⚡ Electricity Usage (kWh)"
+                android:textColor="@color/dark_red"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:layout_marginTop="22dp" />
+
+            <EditText
+                android:id="@+id/editEtUnits"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:hint="Enter units (1 - 1000)"
+                android:inputType="number"
+                android:padding="12dp"
+                android:textSize="16sp"
+                android:backgroundTint="@color/primary_red" />
+
+            <!-- Rebate -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🎁 Rebate Percentage"
+                android:textColor="@color/dark_red"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:layout_marginTop="22dp" />
+
+            <TextView
+                android:id="@+id/editTvRebate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="0%"
+                android:textColor="@color/primary_red"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:layout_marginTop="8dp" />
+
+            <SeekBar
+                android:id="@+id/editSeekBarRebate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:max="5"
+                android:progress="0"
+                android:progressTint="@color/primary_red"
+                android:thumbTint="@color/dark_red" />
+
+            <!-- Helpful Notice -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Notice: Electricity usage must be between 1 and 1000 kWh. Rebate is limited to 0% - 5%."
+                android:textColor="@color/text_grey"
+                android:textSize="13sp"
+                android:background="@color/soft_yellow"
+                android:padding="12dp"
+                android:layout_marginTop="24dp" />
+
+            <!-- Save Changes -->
+            <Button
+                android:id="@+id/btnSaveChanges"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:text="SAVE CHANGES"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                android:backgroundTint="@color/primary_red"
+                android:layout_marginTop="28dp" />
+
+            <!-- Cancel -->
+            <Button
+                android:id="@+id/btnCancel"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:text="CANCEL"
+                android:textColor="@color/dark_red"
+                android:textStyle="bold"
+                android:backgroundTint="@color/electric_yellow"
+                android:layout_marginTop="10dp" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</LinearLayout>

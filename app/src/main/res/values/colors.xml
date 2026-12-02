@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Basic Colours -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- ElectriCalc Red & Yellow Theme -->
+    <color name="primary_red">#B91C1C</color>
+    <color name="dark_red">#991B1B</color>
+    <color name="electric_yellow">#FFC928</color>
+    <color name="soft_yellow">#FFF5D6</color>
+
+    <!-- Background Colours -->
+    <color name="app_background">#FFF9ED</color>
+    <color name="card_white">#FFFFFF</color>
+
+    <!-- Text Colours -->
+    <color name="text_dark">#333333</color>
+    <color name="text_grey">#777777</color>
+
+    <!-- Result Colours -->
+    <color name="success_green">#16804A</color>
+
+</resources>
